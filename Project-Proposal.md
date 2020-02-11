@@ -10,6 +10,7 @@ We will be working on a p2p file sharing software to allow for decentralized fil
 ### Specifications
 * To be used in Unix and Windows systems
 * Any type of hardware should be able to use the software, although enough free hard drive space is necessary.
+* Code will be written in C or C++, but can be open to change if need be.
 
 ### Roles
 * Jayson: Team Lead/Back-end
