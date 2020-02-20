@@ -1,27 +1,46 @@
 User Stories and Prioritization
 ===============================
 1:
+
 Title: 
+
 Priority: 
+
 Units (Story Points): 
 
+
 2:
+
 Title: Design GUI
+
 Priority: 3
+
 Units (Story Points): 5
+
 Determine a GUI to use for the program
 
+
 3:
+
 Title: File transfer
+
 Priority: 1
+
 Units (Story Points): 7
+
 A user wishes to transfer files from their local system to their peers
 
+
 4:
+
 Title: P2P connectivity
+
 Priority: 1
+
 Units (Story Points): 6
+
 Implement functionality of talking via p2p.
+
 
 5:
 Title: Automation
