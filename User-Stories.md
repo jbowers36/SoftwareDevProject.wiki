@@ -45,7 +45,7 @@ Hours per Week: <Hours per Week (choose a number between 20-40)>
 <User Story Name (User Story Number)>\
 <User Story Name (User Story Number)>\
 ...\
-<User Story Name (User Story Number)>\
+<User Story Name (User Story Number)>
 * Iteration 2:\
 ** Week 3:\
 <User Story Name (User Story Number)>\
