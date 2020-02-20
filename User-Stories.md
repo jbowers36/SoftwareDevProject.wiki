@@ -3,37 +3,37 @@ User Stories and Prioritization
 1:\
 Title: Design GUI\
 Priority: 3\
-Units (Story Points): 5\
+Units (Story Points): 10\
 User needs a GUI interface in order to interact with the file transfers and contact lists.
 
 2:\
 Title: File transfer\
 Priority: 1\
-Units (Story Points): 7\
+Units (Story Points): 30\
 User needs the ability to transfer files to another peer from their contact list.
 
 3:\
 Title: P2P connectivity\
 Priority: 1\
-Units (Story Points): 6\
+Units (Story Points): 40\
 User needs the ability to connect to their contact lists via peer-to-peer connection.
 
 4:\
 Title: Automation\
 Priority: 2\
-Units (Story Points): 5\
+Units (Story Points): 30\
 User needs to have the files automatically sync with their contacts so there is no manual input to have redundancy
 
 5:\
 Title: Redundancy\
 Priority: 1\
-Units (Story Points): 6\
+Units (Story Points): 25\
 User needs to be able to have a file check against peers to determine a download/upload transfer.
 
 6:\
 Title: Contact List\
 Priority: 2\
-Units (Story Points): 6\
+Units (Story Points): 15\
 User needs to be able to see and interact with peers whom they need to have file reciprocity with.
 
 Iterations\
