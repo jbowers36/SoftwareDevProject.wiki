@@ -76,4 +76,3 @@ Task C: <title>\
 <details>\
 ...\
 Task X: <title>\
-<details>
