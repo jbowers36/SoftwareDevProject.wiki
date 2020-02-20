@@ -1,11 +1,10 @@
 User Stories and Prioritization
 ===============================
-1:\n
+1:
 Title: Design GUI
 Priority: 3
 Units (Story Points): 5
 Determine a GUI to use for the program
-
 
 2:
 
@@ -75,4 +74,3 @@ Task C: <title>
 ...
 Task X: <title>
 <details>
-
