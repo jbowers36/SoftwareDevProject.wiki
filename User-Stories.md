@@ -6,7 +6,7 @@ Priority: 3\
 Units (Story Points): 5\
 Determine a GUI to use for the program
 
-2:
+2:\
 Title: File transfer\
 Priority: 1\
 Units (Story Points): 7\
