@@ -69,10 +69,7 @@ Breaking the Most Complex User Story into at Least 3 Tasks\
 ==========================================================\
 <User Story Name (User Story Number)>\
 Task A: <title>\
-<details>\
 Task B: <title>\
-<details>\
 Task C: <title>\
-<details>\
 ...\
 Task X: <title>\
