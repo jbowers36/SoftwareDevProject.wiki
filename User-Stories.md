@@ -34,7 +34,7 @@ As a user I need to be able to have a file check against peers to determine a do
 Title: Contact List\
 Priority: 2\
 Units (Story Points): 15\
-User needs to be able to see and interact with peers whom they need to have file reciprocity with.
+As a user I need to be able to see and interact with contacts whom they need to have file reciprocity with so that it is easier to use.
 
 Iterations\
 ==========\
