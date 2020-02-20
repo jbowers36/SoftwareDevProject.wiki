@@ -1,6 +1,6 @@
 User Stories and Prioritization
 ===============================
-1:
+1:\n
 Title: Design GUI
 Priority: 3
 Units (Story Points): 5
