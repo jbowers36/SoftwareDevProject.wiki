@@ -17,3 +17,6 @@
 **Connectivity:** Method used to establish a link between contacts
 
 **Sync:** Method used to call a redundant file check against contact list
+
+# UI Designs
+![](https://github.com/jbowers36/SoftwareDevProject/blob/master/Prototype%20UI.png)
