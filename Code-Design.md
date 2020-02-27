@@ -3,7 +3,7 @@
 # Explanation:
 
 ## Classes
-**Me:** Class used to hold attributes about the local machine and it's user
+**Me:** Class used to hold attributes about the local machine
 
 **Contact List:** Class used to hold attributes about the contacts for the user
 
