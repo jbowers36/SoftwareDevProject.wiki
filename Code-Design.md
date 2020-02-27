@@ -20,3 +20,4 @@
 
 # UI Designs
 ![](https://github.com/jbowers36/SoftwareDevProject/blob/master/Prototype%20UI.png)
+![](https://github.com/jbowers36/SoftwareDevProject/blob/master/ui2.png)
