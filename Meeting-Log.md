@@ -7,4 +7,4 @@
 
 2/25: Finished user stories and started to work on Code Design in Visio
 
-2/27: 
+2/27: Edited Code Design
