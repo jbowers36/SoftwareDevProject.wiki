@@ -8,3 +8,9 @@
 2/25: Finished user stories and started to work on Code Design in Visio
 
 2/27: Edited Code Design
+
+### Week 3:
+
+3/3: Matt and Jayson talked about making a better UML Diagram for the Code design. (20 min)
+
+3/5: 
