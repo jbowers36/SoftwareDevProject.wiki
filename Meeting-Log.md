@@ -13,4 +13,4 @@
 
 3/3: Matt and Jayson talked about making a better UML Diagram for the Code design. (20 min)
 
-3/5: 
+3/5: Tyler and Jayson Revised a final code design in Visio. (30 min)
