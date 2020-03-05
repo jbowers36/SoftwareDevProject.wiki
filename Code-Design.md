@@ -1,4 +1,4 @@
-![](https://github.com/jbowers36/SoftwareDevProject/blob/master/zl4EERa.png)
+![](https://github.com/jbowers36/SoftwareDevProject/blob/master/Code Design.png)
 
 # Explanation:
 
