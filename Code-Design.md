@@ -5,7 +5,11 @@
 ## Classes
 **Me:** Class used to hold attributes about the local machine
 
-**Contact List:** Class used to hold attributes about the contacts for the user
+**Contacts:** Class used to hold attributes about the contacts for the user
+
+**Group:** Class used to hold attributes about the contacts within a group
+
+**File:** Class used to define information about an instance of a file.
 
 ## Methods
 **Main:** Method used to run the GUI and call the syncing methods
