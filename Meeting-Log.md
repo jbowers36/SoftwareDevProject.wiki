@@ -31,6 +31,6 @@
 
 4/2: Matt, Jayson, and Tyler worked on delegating tasks to work on before Phase 1 end.
 
-###Week 8:
+### Week 8:
 
 4/9: Matt and Jayson downloaded qTox and added each other for testing different tweaks. Tyler worked on testing GUI visual toolkits
