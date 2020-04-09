@@ -33,5 +33,4 @@
 
 ###Week 8:
 
-4/9: Matt and Jayson downloaded qTox and added each other for testing different tweaks.
-     Tyler worked on GUI visual toolkits
+4/9: Matt and Jayson downloaded qTox and added each other for testing different tweaks. Tyler worked on testing GUI visual toolkits
