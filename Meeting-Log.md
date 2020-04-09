@@ -15,17 +15,9 @@
 
 3/5: Tyler and Jayson Revised a class diagram for the code design. (40 min)
 
-### Week 4:
+### Week 4, 5, & 6:
 
-3/10: Spring Break
-
-3/12: Spring Break
-
-### Week 5:
-
-3/17:
-
-3/19:
+Corona/Spring Break 
 
 ### Week 7:
 
